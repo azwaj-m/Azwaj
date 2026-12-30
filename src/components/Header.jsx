@@ -12,7 +12,7 @@ const Header = ({ searchQuery, setSearchQuery, toggleSidebar, onNotificationClic
   const userPhoto = user.photoURL || user.img || 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=100';
 
   return (
-    <header className="bg-[#3D0A0A] pt-2.5 pb-3.5 px-4 rounded-b-[24px] shadow-2xl relative z-50 border-b-2 border-[#D4AF37]/30" dir="rtl">
+    <header className="bg-[#3D0A0A] pt-2.5 pb-3.5 px-4 rounded-b-[24px] shadow-2xl relative z-50 border-b-2 border-[#D4AF37]/30 app-header-safe">
       
       {/* 👑 ٹاپ رو: پروفائل، برانڈ نام اور بیل آئیکن */}
       <div className="flex justify-between items-center mb-3">

@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import React, { useState, useMemo, useEffect } from 'react';
 import { AuthService } from "./services/AuthService";
 import { initialProfiles } from './utils/seedData';
@@ -18,6 +19,21 @@ import Subscription from './pages/Subscription';
 import Verification from './pages/Verification';
 
 const App = () => {
+
+  const { i18n } = useTranslation();
+  useEffect(() => {
+    const applyDir = (lng) => {
+      const lang = (lng || i18n.resolvedLanguage || i18n.language || "ur").trim();
+      const base = lang.split("-")[0].toLowerCase();
+      const rtl = ["ur", "ar", "fa", "ps", "sd", "he"].includes(base);
+      document.documentElement.lang = lang;
+      document.documentElement.dir = rtl ? "rtl" : "ltr";
+    };
+    applyDir(i18n.language);
+    i18n.on("languageChanged", applyDir);
+    return () => i18n.off("languageChanged", applyDir);
+  }, [i18n]);
+
   const [user, setUser] = useState(null);
   const [authLoading, setAuthLoading] = useState(true);
   const [activeTab, setActiveTab] = useState('home');
@@ -54,7 +70,7 @@ const App = () => {
   // 🚨 فیز 1: لوڈنگ ڈیٹیکٹر
   if (authLoading) {
     return (
-      <div className="h-screen bg-[#1a0007] flex flex-col items-center justify-center">
+      <div className="min-h-dvh bg-[#1a0007] flex flex-col items-center justify-center">
         <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-[#D4AF37]"></div>
         <p className="text-[#D4AF37] mt-4 font-black text-[10px] tracking-widest uppercase">Initializing Core...</p>
       </div>
@@ -89,7 +105,7 @@ const App = () => {
   return (
     /* 🏰 اب پوری ایپ کا مین فریم آپ کی نئی بنائی گئی فرشی امیج (BkG.png) پر لاکڈ ہے */
     <div
-      className="max-w-md mx-auto h-screen flex flex-col overflow-hidden relative shadow-2xl bg-cover bg-center bg-no-repeat"
+      className="w-full max-w-md md:max-w-2xl lg:max-w-4xl mx-auto min-h-dvh flex flex-col overflow-hidden relative shadow-2xl bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: "url('/images/BkG.png')" }}
     >
       <Sidebar isOpen={isSidebarOpen} onClose={() => setIsSidebarOpen(false)} onAction={handleSidebarAction} />
@@ -107,7 +123,7 @@ const App = () => {
         <Header searchQuery={searchQuery} setSearchQuery={setSearchQuery} toggleSidebar={() => setIsSidebarOpen(true)} />
       )}
 
-      <main className="flex-1 overflow-y-auto no-scrollbar pb-20">
+      <main className="flex-1 overflow-y-auto no-scrollbar app-main-safe">
         {renderContent()}
       </main>
 

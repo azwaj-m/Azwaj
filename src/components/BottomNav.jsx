@@ -16,7 +16,7 @@ const BottomNav = ({ activeTab, setActiveTab, setCurrentView }) => {
   };
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-[100] max-w-md mx-auto" dir="rtl">
+    <div className="fixed bottom-0 left-0 right-0 z-[100] w-full max-w-md md:max-w-2xl lg:max-w-4xl mx-auto app-bottom-nav-safe">
       {/* 👑 مین نیویگیشن بار */}
       <nav className="bg-[#2b000d]/95 backdrop-blur-md py-1.5 px-3 border-t-2 border-[#D4AF37]/30 flex justify-between items-end rounded-t-[30px] shadow-[0_-8px_30px_rgba(0,0,0,0.4)]">
         {tabs.map((tab) => {

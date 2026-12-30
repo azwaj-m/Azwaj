@@ -2,32 +2,75 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer utilities {
-  /* 🚫 ہوم پیج کے نچلے تھمب نیلز کے لیے ڈیفالٹ براؤزر اسکرول بار کو چھپانے کا رول */
-  .no-scrollbar::-webkit-scrollbar {
-    display: none;
-  }
-  .no-scrollbar {
-    -ms-overflow-style: none;  /* IE and Edge */
-    scrollbar-width: none;  /* Firefox */
-  }
+:root {
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
 }
 
-/* 🎨 ایپ کا گلوبل بیک گراؤنڈ اسموتھنگ رول */
+html,
+body,
+#root {
+  min-height: 100dvh;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
-  margin: 0;
-  background-color: #F3E6D3;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding-left: var(--sal);
+  padding-right: var(--sar);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  -webkit-text-size-adjust: 100%;
 }
 
-/* 🎪 سوائپر کارڈز کے ڈراپ شیڈو کو مزید گہرا اور پریمیم بنانے کے لیے */
-.swiper-slide-shadow {
-  background: rgba(74, 14, 14, 0.3) !important;
-  border-radius: 45px !important;
+/* تصاویر، ویڈیوز اور SVG کبھی کنٹینر سے باہر نہ نکلیں */
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-.swiper-cards {
-  overflow: visible !important;
+/* Flex/Grid آئٹمز کے اندر لمبے متن سے لے آؤٹ ٹوٹنے سے روکیں */
+.app-shell,
+main,
+section,
+.grid > *,
+.flex > * {
+  min-width: 0;
+}
+
+/* فکسڈ ہیڈر اور باٹم نیو کے لیے سیف اسپیس */
+.app-header-safe {
+  padding-top: calc(var(--sat) + 0.5rem);
+}
+
+.app-main-safe {
+  padding-bottom: calc(var(--sab) + 5.5rem);
+}
+
+.app-bottom-nav-safe {
+  padding-bottom: calc(var(--sab) + 0.5rem);
+}
+
+/* موبائل پر افقی ٹیبز/کارڈز کے لیے ہموار اسکرول */
+.scroll-x-clean {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+.scroll-x-clean::-webkit-scrollbar {
+  display: none;
+}
+
+/* ماڈلز اور چیٹ ونڈوز کو چھوٹی اسکرین میں فٹ رکھیں */
+.modal-card-responsive {
+  width: min(100vw - 1.5rem, 32rem);
+  max-height: calc(100dvh - var(--sat) - var(--sab) - 2rem);
+  overflow-y: auto;
 }

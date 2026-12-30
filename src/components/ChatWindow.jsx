@@ -20,7 +20,7 @@ const ChatWindow = ({ activeChat, onBack }) => {
       </div>
 
       {/* پیغامات */}
-      <div className="flex-1 p-4 overflow-y-auto space-y-3 flex flex-col justify-end">
+      <div className="flex-1 p-4 overflow-y-auto space-y-3 flex flex-col">
         {messages.map(m => (
           <div 
             key={m.id} 
