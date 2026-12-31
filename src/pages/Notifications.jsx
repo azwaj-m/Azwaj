@@ -62,7 +62,7 @@ const Notifications = ({ setActiveTab, setCurrentView }) => {
       {/* ہیڈر */}
       <div className="p-4 flex justify-between items-center bg-transparent border-b border-gray-100 sticky top-0 z-10">
         <h2 className="text-[#4A0E0E] text-xl font-black uppercase tracking-tight">Activity</h2>
-        <button className="text-[10px] font-bold text-[#D4AF37] uppercase bg-[#4A0E0E] px-3 py-1 rounded-full">
+        <button type="button" onClick={() => setActiveTab && setActiveTab('discover')} className="text-[10px] font-bold text-[#D4AF37] uppercase bg-[#4A0E0E] px-3 py-1 rounded-full">
           Mark all read
         </button>
       </div>

@@ -120,7 +120,7 @@ const Chat = () => {
             className="w-full bg-transparent text-xs font-bold text-[#4A0E0E] focus:outline-hidden text-start"
           />
         </div>
-        <button type="button" className="p-2.5 bg-transparent border border-gray-100 rounded-xl text-[#4A0E0E] shadow-xs active:scale-95">
+        <button type="button" onClick={() => setSearchQuery('')} title="Clear" className="p-2.5 bg-transparent border border-gray-100 rounded-xl text-[#4A0E0E] shadow-xs active:scale-95">
           <SlidersHorizontal size={14} />
         </button>
       </div>

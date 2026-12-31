@@ -17,6 +17,8 @@ import Notifications from './pages/Notifications';
 import ProfileManager from './pages/ProfileManager';
 import Subscription from './pages/Subscription';
 import Verification from './pages/Verification';
+import HelpSupport from './pages/HelpSupport';
+import BlockedProfiles from './pages/BlockedProfiles';
 
 const App = () => {
 
@@ -88,6 +90,9 @@ const App = () => {
         case 'privacy_settings': return <ProfileSettings onBack={() => setCurrentView('main')} />;
         case 'verification': return <Verification onBack={() => setCurrentView('main')} />;
         case 'premium': return <Subscription onUpgrade={() => setCurrentView('main')} onBack={() => setCurrentView('main')} />;
+        case 'edit_profile': return <ProfileManager onNavigate={setActiveTab} setCurrentView={setCurrentView} />;
+        case 'help': return <HelpSupport onBack={() => setCurrentView('main')} />;
+        case 'blocked': return <BlockedProfiles onBack={() => setCurrentView('main')} />;
         default: return <Home profiles={filteredProfiles} setSelectedProfile={setSelectedProfile} />;
       }
     }
