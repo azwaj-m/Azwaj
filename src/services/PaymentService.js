@@ -1,54 +1,46 @@
-import { secureStorage } from '../utils/secureStorage';
+import { secureStorage } from "../utils/secureStorage";
 
 export const PaymentService = {
-  getPlans: () => {
-    return [
-      {
-        id: 'silver_1_month',
-        name: 'SILVER',
-        price: '$19.99',
-        duration: '1 MONTH',
-        badge: '🥈',
-        popular: false
-      },
-      {
-        id: 'gold_3_months',
-        name: 'GOLD',
-        price: '$39.99',
-        duration: '3 MONTHS',
-        badge: '👑',
-        popular: true
-      },
-      {
-        id: 'platinum_6_months',
-        name: 'PLATINUM',
-        price: '$59.99',
-        duration: '6 MONTHS',
-        badge: '💎',
-        popular: false
-      }
-    ];
+  plans: {
+    gold: { id: "gold", name: "Gold", price: "$19.99" },
+    diamond: { id: "diamond", name: "Diamond", price: "$39.99" },
+    royal: { id: "royal", name: "Royal", price: "$59.99" },
   },
 
-  processPayment: async (paymentDetails) => {
-    return new Promise((resolve) => {
-      setTimeout(() => {
-        const phoneRegex = /^((\+92)|(0092)|(92)|(0))?3[0-9]{9}$/;
-        if (!phoneRegex.test(paymentDetails.mobileNumber)) {
-          resolve({ 
-            success: false, 
-            message: "برائے مہربانی درست ایزی پیسہ/جیز کیش موبائل نمبر درج کریں۔" 
-          });
-          return;
-        }
+  processPayment: async (paymentDetails = {}) => {
+    const method = paymentDetails.method;
+    const phone = String(paymentDetails.mobileNumber || paymentDetails.phone || "").trim();
 
-        const txId = 'TXN' + Math.floor(10000000 + Math.random() * 90000000);
-        resolve({
-          success: true,
-          message: "ادائیگی کامیابی سے مکمل ہو گئی ہے! آپ کی پریمیم ممبرشپ فوری طور پر فعال کر دی گئی ہے۔",
-          txId: txId
-        });
-      }, 2000);
-    });
-  }
+    if (method === "easypaisa" || method === "jazzcash") {
+      const phoneRegex = /^((\+92)|(0092)|(92)|(0))?3[0-9]{9}$/;
+      if (!phoneRegex.test(phone)) {
+        return {
+          ok: false,
+          status: "invalid_phone",
+          message: "برائے مہربانی درست ایزی پیسہ/جیز کیش موبائل نمبر درج کریں۔",
+        };
+      }
+    }
+
+    const referenceId = `AZW-${Date.now().toString(36).toUpperCase()}`;
+    const record = {
+      referenceId,
+      plan: paymentDetails.plan || "gold",
+      method: method || "unknown",
+      status: "pending_verification",
+      createdAt: new Date().toISOString(),
+    };
+
+    const existing = secureStorage.getItem("pending_payments") || [];
+    existing.unshift(record);
+    secureStorage.setItem("pending_payments", existing.slice(0, 20));
+
+    return {
+      ok: true,
+      verified: false,
+      status: "pending_verification",
+      referenceId,
+      message: "درخواست ریکارڈ ہو گئی ہے۔ ادائیگی کی تصدیق کے بعد پریمیم فیچر فعال ہوگا۔",
+    };
+  },
 };
