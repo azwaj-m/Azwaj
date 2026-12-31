@@ -43,7 +43,7 @@ const Chat = () => {
   // 1️⃣ ویو اے: اگر کسی کی چیٹ اوپن ہو (Personal Chat Screen)
   if (activeChat) {
     return (
-      <div className="w-full h-full bg-[#FFFDF9] flex flex-col fixed inset-0 z-50 max-w-md mx-auto">
+      <div className="w-full h-full bg-[#FFFDF9] flex flex-col fixed inset-0 z-[120] max-w-md mx-auto">
         {/* واٹس ایپ اسٹائل پریمیم چیٹ ہیڈر */}
         <header className=" from-[#4A0E0E] to-[#3D0A0A] p-4 flex items-center justify-between border-b border-[#D4AF37]/20 shadow-md">
           <div className="flex items-center gap-3">

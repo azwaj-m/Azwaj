@@ -22,7 +22,7 @@ const LanguageSelectorModal = ({ isOpen, onClose }) => {
   );
 
   return (
-    <div className="fixed inset-0 bg-black/60 z-[300] backdrop-blur-xs flex items-center justify-center p-4 animate-fadeIn">
+    <div className="fixed inset-0 bg-black/60 z-[100000] backdrop-blur-xs flex items-center justify-center p-4 animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-sm rounded-[32px] border border-[#D4AF37]/20 shadow-2xl overflow-hidden flex flex-col max-h-[80vh]">
         
         {/* ہیڈر بار */}
