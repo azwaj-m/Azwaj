@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { createContext, useContext, useState, useEffect, useMemo } from 'react';
 import { useLiveProfiles } from '../hooks/useLiveProfiles';
 

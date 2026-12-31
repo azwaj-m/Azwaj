@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { useState } from 'react';
 import { ArrowRight, Eye, EyeOff, Lock, ShieldCheck, Bell } from 'lucide-react';
 

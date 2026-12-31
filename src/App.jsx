@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { useTranslation } from "react-i18next";
 import React, { useState, useMemo, useEffect } from 'react';
 import { AuthService } from "./services/AuthService";

@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 

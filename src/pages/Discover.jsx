@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSearchTranslator } from '../hooks/useSearchTranslator';

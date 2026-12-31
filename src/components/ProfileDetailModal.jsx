@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { useState, useEffect } from 'react';
 import { X, MessageCircle, MapPin, Briefcase, GraduationCap, Calendar, Sparkles } from 'lucide-react';
 import VerifiedBadge from './VerifiedBadge';

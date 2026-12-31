@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React from 'react';
 import { MessageCircle, Heart, Crown, User, ChevronRight, Clock, Star } from 'lucide-react';
 

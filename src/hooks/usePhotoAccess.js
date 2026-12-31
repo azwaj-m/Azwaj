@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { useState, useEffect } from 'react';
 import { PhotoAccessService } from '../services/PhotoAccessService';
 import { useUser } from '../context/UserContext';

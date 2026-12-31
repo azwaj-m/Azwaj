@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 export const sendMessage = (message, senderId, receiverId) => {
   const newMessage = {
     id: Date.now(),

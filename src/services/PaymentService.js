@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { secureStorage } from "../utils/secureStorage";
 
 export const PaymentService = {

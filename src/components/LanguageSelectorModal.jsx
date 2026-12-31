@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { useState } from 'react';
 import { X, Search, Globe } from 'lucide-react';
 import { allLanguages } from '../utils/languages';

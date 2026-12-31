@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { useEffect, useState } from "react";
 import { collection, onSnapshot, limit, query } from "firebase/firestore";
 import { db } from "../utils/firebase";

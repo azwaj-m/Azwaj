@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React from 'react';
 import { ShieldCheck } from 'lucide-react';
 

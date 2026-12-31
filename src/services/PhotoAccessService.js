@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { db } from '../utils/firebase';
 // اگر فائر بیس فلیٹ فائلز ہیں تو ہم لوکل اسٹوریج بیک اپ بھی رکھتے ہیں تاکہ ٹیسٹنگ میں ایرر نہ آئے
 import { secureStorage } from '../utils/secureStorage';

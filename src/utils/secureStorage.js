@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 // سادہ لوکل اسٹوریج کو سیکیور بنانے کے لیے بیس ۶۴ یا انکرپشن لاجک
 const SECRET_KEY = "Azwaj_Secure_Token_Key_2026";
 

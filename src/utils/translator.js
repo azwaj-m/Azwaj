@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 // src/utils/translator.js
 
 // ایک سادہ میموری کیشے (Cache) تاکہ بار بار ایک ہی چیز ترجمہ نہ ہو

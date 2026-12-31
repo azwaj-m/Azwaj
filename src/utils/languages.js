@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 export const allLanguages = [
   { code: 'ur', name: 'Urdu', native: 'اردو' },
   { code: 'en', name: 'English', native: 'English' },

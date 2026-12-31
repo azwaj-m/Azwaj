@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { useState } from 'react';
 import { Send, ArrowRight } from 'lucide-react';
 

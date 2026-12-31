@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 /**
  * Merges seed/fallback items with live Firestore/backend items.
  * Live items win on matching id/uid; newly added live items stay at the top.

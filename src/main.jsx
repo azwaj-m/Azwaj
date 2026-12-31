@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React from "react";
 import ReactDOM from "react-dom/client";
 import "./services/i18n.js";

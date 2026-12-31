@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { auth, googleProvider, db } from "../utils/firebase";
 import {
   onAuthStateChanged,

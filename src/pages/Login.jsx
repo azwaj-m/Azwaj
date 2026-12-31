@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import React, { useState, useEffect } from 'react';
 import { AuthService } from '../services/AuthService';
 import { Phone, Lock, User, ShieldCheck, LogIn, UserPlus } from 'lucide-react';

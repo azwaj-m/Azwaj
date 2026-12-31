@@ -1,3 +1,4 @@
+/*! Azwaj | Copyright (c) 2026 Alingo Developers | Proprietary License */
 import { useTranslation } from 'react-i18next';
 
 export const useSearchTranslator = () => {
