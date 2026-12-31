@@ -18,9 +18,6 @@ function Login({ onLoginSuccess }) {
 
   useEffect(() => {
     AuthService.setupRecaptcha("recaptcha-container");
-    if (!isPasswordLogin) {
-      window.recaptchaVerifier = new RecaptchaVerifier(auth, "recaptcha-container", { size: "invisible" });
-    }
   }, [isPasswordLogin]);
 
   const handlePasswordLogin = async (e) => {
