@@ -14,7 +14,7 @@ const Verification = ({ onBack }) => {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col" dir="rtl">
+    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col">
       {/* ہیڈر بار */}
       <header className="bg-gradient-to-r from-[#4A0E0E] to-[#3D0A0A] p-5 rounded-b-[35px] shadow-xl flex items-center gap-4 border-b border-[#D4AF37]/20">
         <button type="button" onClick={onBack} className="text-[#D4AF37] p-2 hover:bg-transparent/10 rounded-full transition-all active:scale-90">
@@ -27,7 +27,7 @@ const Verification = ({ onBack }) => {
       </header>
 
       {/* فارم ایریا */}
-      <form onSubmit={handleSubmit} className="p-5 space-y-5 flex-1 overflow-y-auto no-scrollbar text-right pb-24">
+      <form onSubmit={handleSubmit} className="p-5 space-y-5 flex-1 overflow-y-auto no-scrollbar text-start pb-24">
         
         {/* معلومات گائیڈ الرٹ */}
         <div className="p-4 bg-blue-50/60 border border-blue-100 rounded-2xl flex items-start gap-3">

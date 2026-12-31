@@ -14,7 +14,7 @@ const PrivacySettings = ({ onBack }) => {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col" dir="rtl">
+    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col">
       {/* ہیڈر بار */}
       <header className="bg-gradient-to-r from-[#4A0E0E] to-[#3D0A0A] p-5 rounded-b-[35px] shadow-xl flex items-center gap-4 border-b border-[#D4AF37]/20">
         <button type="button" onClick={onBack} className="text-[#D4AF37] p-2 hover:bg-white/10 rounded-full transition-all active:scale-90">
@@ -30,7 +30,7 @@ const PrivacySettings = ({ onBack }) => {
       <div className="p-5 space-y-4 flex-1 overflow-y-auto no-scrollbar pb-24">
         
         {/* کارڈ 1: تصویر چھپائیں */}
-        <div className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm flex items-center justify-between text-right">
+        <div className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm flex items-center justify-between text-start">
           <div className="flex items-center gap-3">
             <div className="p-2.5 bg-[#F5E6D3]/40 rounded-xl text-[#4A0E0E]">
               {settings.hidePhoto ? <EyeOff size={18} /> : <Eye size={18} />}
@@ -49,7 +49,7 @@ const PrivacySettings = ({ onBack }) => {
         </div>
 
         {/* کارڈ 2: عمر چھپائیں */}
-        <div className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm flex items-center justify-between text-right">
+        <div className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm flex items-center justify-between text-start">
           <div className="flex items-center gap-3">
             <div className="p-2.5 bg-[#F5E6D3]/40 rounded-xl text-[#4A0E0E]">
               <Lock size={18} />
@@ -68,7 +68,7 @@ const PrivacySettings = ({ onBack }) => {
         </div>
 
         {/* کارڈ 3: صرف پریمیم رشتے */}
-        <div className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm flex items-center justify-between text-right">
+        <div className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm flex items-center justify-between text-start">
           <div className="flex items-center gap-3">
             <div className="p-2.5 bg-amber-50 rounded-xl text-amber-600">
               <ShieldCheck size={18} />

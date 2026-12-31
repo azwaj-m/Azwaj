@@ -34,11 +34,11 @@ const Header = ({ searchQuery, setSearchQuery, toggleSidebar, onNotificationClic
         
         {/* درمیان میں: برانڈ نام اور پریمیم جیومیٹرک لوگو ہولڈر */}
         <div className="flex items-center gap-3">
-          <div className="text-right leading-none flex flex-col justify-center">
+          <div className="text-start leading-none flex flex-col justify-center">
             <h1 className="text-2xl font-black text-[#D4AF37] tracking-tighter uppercase mb-0.5">
               Azwaj
             </h1>
-            <p className="text-[9px] font-black text-[#D4AF37]/80 tracking-[0.25em] uppercase text-right">
+            <p className="text-[9px] font-black text-[#D4AF37]/80 tracking-[0.25em] uppercase text-start">
               {t('marriage', 'MARRIAGE')}
             </p>
           </div>
@@ -81,7 +81,7 @@ const Header = ({ searchQuery, setSearchQuery, toggleSidebar, onNotificationClic
             placeholder={t('search_placeholder', 'یہاں تلاش کریں...')} 
             value={searchQuery} 
             onChange={(e) => setSearchQuery(e.target.value)} 
-            className="w-full bg-[#F5E6D3] border-2 border-[#D4AF37]/20 rounded-2xl py-2 pl-10 pr-10 text-[#3D0A0A] text-right outline-none text-[11px] font-black focus:border-[#D4AF37] transition shadow-inner placeholder:text-[#3D0A0A]/40" 
+            className="w-full bg-[#F5E6D3] border-2 border-[#D4AF37]/20 rounded-2xl py-2 pl-10 pr-10 text-[#3D0A0A] text-start outline-none text-[11px] font-black focus:border-[#D4AF37] transition shadow-inner placeholder:text-[#3D0A0A]/40" 
           />
           {/* سرچ گلاس آئیکن دائیں طرف */}
           <Search size={16} className="absolute right-3 top-1/2 -translate-y-1/2 text-[#3D0A0A]/60" />

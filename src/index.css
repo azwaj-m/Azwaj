@@ -74,3 +74,14 @@ section,
   max-height: calc(100dvh - var(--sat) - var(--sab) - 2rem);
   overflow-y: auto;
 }
+
+/* LTR / RTL Icon Mirroring for Lucide directional arrows */
+html[dir="ltr"] .lucide-arrow-right,
+html[dir="ltr"] .lucide-chevron-right {
+  transform: none;
+}
+
+html[dir="rtl"] .lucide-arrow-left,
+html[dir="rtl"] .lucide-chevron-left {
+  transform: scaleX(-1);
+}

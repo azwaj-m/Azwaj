@@ -22,7 +22,7 @@ const LanguageSelectorModal = ({ isOpen, onClose }) => {
   );
 
   return (
-    <div className="fixed inset-0 bg-black/60 z-[300] backdrop-blur-xs flex items-center justify-center p-4 animate-fadeIn" dir="rtl">
+    <div className="fixed inset-0 bg-black/60 z-[300] backdrop-blur-xs flex items-center justify-center p-4 animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-sm rounded-[32px] border border-[#D4AF37]/20 shadow-2xl overflow-hidden flex flex-col max-h-[80vh]">
         
         {/* ہیڈر بار */}
@@ -55,7 +55,7 @@ const LanguageSelectorModal = ({ isOpen, onClose }) => {
               key={lang.code}
               type="button"
               onClick={() => handleLanguageSelect(lang.code)}
-              className={`w-full flex items-center justify-between p-3 rounded-xl text-right font-bold transition-all text-xs ${
+              className={`w-full flex items-center justify-between p-3 rounded-xl text-start font-bold transition-all text-xs ${
                 i18n.language === lang.code 
                   ? 'bg-[#4A0E0E] text-[#D4AF37] shadow-sm' 
                   : 'text-[#4A0E0E] hover:bg-[#4A0E0E]/5'

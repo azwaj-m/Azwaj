@@ -8,7 +8,7 @@ const NotificationsComponent = () => {
   ];
 
   return (
-    <div className="p-4 space-y-3 text-right">
+    <div className="p-4 space-y-3 text-start">
       <h3 className="font-bold text-gray-800 text-sm mb-4">تازہ ترین نوٹیفیکیشنز</h3>
       {list.map((item) => (
         <div key={item.id} className="bg-white p-3 rounded-xl border border-gray-50 shadow-sm flex items-start gap-3">

@@ -55,7 +55,7 @@ const ProfileDetailModal = ({ profile, onClose, onStartChat }) => {
         </div>
 
         {/* 📝 تفصیلات کا ایریا */}
-        <div className="px-6 pb-8 pt-2 text-right" dir="rtl">
+        <div className="px-6 pb-8 pt-2 text-start">
           <div className="flex items-center justify-start gap-2 mb-1">
             <h2 className="text-xl font-black text-[#4A0E0E] tracking-tight">{profile.fullName || profile.name || 'معزز صارف'}</h2>
             {(profile.isVerified || profile.verificationStatus === 'verified') && <VerifiedBadge status="verified" />}
@@ -73,7 +73,7 @@ const ProfileDetailModal = ({ profile, onClose, onStartChat }) => {
           <div className="grid grid-cols-1 gap-2.5">
             <div className="flex items-center justify-between p-3 bg-white border border-gray-100 rounded-xl shadow-xs">
               <MapPin className="w-4 h-4 text-[#4A0E0E]" />
-              <div className="text-right">
+              <div className="text-start">
                 <p className="text-[9px] text-gray-400 font-bold">موجودہ شہر</p>
                 <p className="text-xs font-black text-[#4A0E0E]">{profile.city || 'پاکستان'}</p>
               </div>
@@ -81,7 +81,7 @@ const ProfileDetailModal = ({ profile, onClose, onStartChat }) => {
 
             <div className="flex items-center justify-between p-3 bg-white border border-gray-100 rounded-xl shadow-xs">
               <Briefcase className="w-4 h-4 text-[#4A0E0E]" />
-              <div className="text-right">
+              <div className="text-start">
                 <p className="text-[9px] text-gray-400 font-bold">پیشہ / ملازمت</p>
                 <p className="text-xs font-black text-[#4A0E0E]">{profile.profession || profile.jobKey || 'ملازمت'}</p>
               </div>

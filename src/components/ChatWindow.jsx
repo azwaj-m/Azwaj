@@ -30,8 +30,8 @@ const ChatWindow = ({ activeChat, onBack }) => {
                 : 'bg-white text-gray-700 self-start rounded-tl-none border border-gray-100'
             }`}
           >
-            <p className="text-right">{m.text}</p>
-            <span className={`block text-[9px] mt-1 text-right ${m.sender === 'me' ? 'text-white/80' : 'text-gray-400'}`}>
+            <p className="text-start">{m.text}</p>
+            <span className={`block text-[9px] mt-1 text-start ${m.sender === 'me' ? 'text-white/80' : 'text-gray-400'}`}>
               {m.time}
             </span>
           </div>
@@ -48,7 +48,7 @@ const ChatWindow = ({ activeChat, onBack }) => {
           value={msg}
           onChange={(e) => setMsg(e.target.value)}
           placeholder="پیغام لکھیں..."
-          className="flex-1 bg-gray-50 text-right px-4 py-2 rounded-xl text-xs focus:outline-none border border-transparent focus:border-rose-300 focus:bg-white"
+          className="flex-1 bg-gray-50 text-start px-4 py-2 rounded-xl text-xs focus:outline-none border border-transparent focus:border-rose-300 focus:bg-white"
         />
       </form>
     </div>

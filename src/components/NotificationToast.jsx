@@ -15,7 +15,7 @@ const NotificationToast = ({ notification, onClose }) => {
         <X className="w-4 h-4 text-gray-400" />
       </button>
 
-      <div className="flex-1 text-right">
+      <div className="flex-1 text-start">
         <h4 className="font-bold text-xs text-rose-500 flex items-center justify-end gap-1">
           <span>{notification.title}</span>
           <MessageCircle className="w-3.5 h-3.5 text-rose-500" />

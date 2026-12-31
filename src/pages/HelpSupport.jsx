@@ -24,7 +24,7 @@ const HelpSupport = ({ onBack }) => {
   ];
 
   return (
-    <div className="animate-in fade-in slide-in-from-right duration-500 bg-[#FDF5F5] min-h-screen pb-20 text-right" dir="rtl">
+    <div className="animate-in fade-in slide-in-from-right duration-500 bg-[#FDF5F5] min-h-screen pb-20 text-start">
       {/* ہیڈر */}
       <div className="bg-[#4A0E0E] p-8 rounded-b-[50px] shadow-xl text-white relative overflow-hidden">
         <button onClick={onBack} className="mb-4 bg-white/10 p-2 rounded-full">
@@ -65,7 +65,7 @@ const HelpSupport = ({ onBack }) => {
             <div key={idx} className="bg-white rounded-[25px] shadow-sm border border-red-50 overflow-hidden">
               <button 
                 onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
-                className="w-full p-5 flex items-center justify-between text-right"
+                className="w-full p-5 flex items-center justify-between text-start"
               >
                 {openFaq === idx ? <ChevronUp size={18} className="text-[#D4AF37]" /> : <ChevronDown size={18} className="text-gray-400" />}
                 <span className="text-sm font-bold text-[#4A0E0E]">{faq.q}</span>

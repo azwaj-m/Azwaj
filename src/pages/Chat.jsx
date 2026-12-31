@@ -43,7 +43,7 @@ const Chat = () => {
   // 1️⃣ ویو اے: اگر کسی کی چیٹ اوپن ہو (Personal Chat Screen)
   if (activeChat) {
     return (
-      <div className="w-full h-full bg-[#FFFDF9] flex flex-col fixed inset-0 z-50 max-w-md mx-auto" dir="rtl">
+      <div className="w-full h-full bg-[#FFFDF9] flex flex-col fixed inset-0 z-50 max-w-md mx-auto">
         {/* واٹس ایپ اسٹائل پریمیم چیٹ ہیڈر */}
         <header className=" from-[#4A0E0E] to-[#3D0A0A] p-4 flex items-center justify-between border-b border-[#D4AF37]/20 shadow-md">
           <div className="flex items-center gap-3">
@@ -54,7 +54,7 @@ const Chat = () => {
               <img src={activeChat.photoURL} alt="" className="w-10 h-10 rounded-full object-cover border border-[#D4AF37]/30" />
               {activeChat.isOnline && <Circle size={10} className="absolute bottom-0 right-0 fill-green-500 text-green-500" />}
             </div>
-            <div className="text-right">
+            <div className="text-start">
               <h4 className="text-xs font-black text-[#D4AF37]">{activeChat.fullName}</h4>
               <p className="text-[9px] text-gray-300 font-bold">{activeChat.isOnline ? 'آن لائن' : 'آف لائن'}</p>
             </div>
@@ -75,7 +75,7 @@ const Chat = () => {
                   : 'bg-transparent text-[#4A0E0E] border border-gray-100 rounded-tl-none'
               }`}>
                 <p className="leading-relaxed">{msg.text}</p>
-                <div className="text-[8px] mt-1 text-left opacity-70 flex items-center justify-end gap-0.5">
+                <div className="text-[8px] mt-1 text-start opacity-70 flex items-center justify-end gap-0.5">
                   {msg.time} {msg.sender === 'me' && <CheckCheck size={10} className="text-[#D4AF37]" />}
                 </div>
               </div>
@@ -102,7 +102,7 @@ const Chat = () => {
 
   // 2️⃣ ویو بی: واٹس ایپ چیٹ لسٹ (Main Screen View)
   return (
-    <div className="w-full h-full bg-[#FFFDF9] flex flex-col" dir="rtl">
+    <div className="w-full h-full bg-[#FFFDF9] flex flex-col">
       {/* لائیو چیٹ ٹائٹل بار (ہیڈر ختم کرنے کی وجہ سے اب یہ خود مختار ہے) */}
       <div className="p-5  from-[#4A0E0E] to-[#3D0A0A] rounded-b-[35px] shadow-lg">
         <h2 className="text-center text-sm font-black text-[#D4AF37] tracking-wider uppercase">لائیو بات چیت (Chats)</h2>
@@ -117,7 +117,7 @@ const Chat = () => {
             placeholder="چیٹ تلاش کریں..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full bg-transparent text-xs font-bold text-[#4A0E0E] focus:outline-hidden text-right"
+            className="w-full bg-transparent text-xs font-bold text-[#4A0E0E] focus:outline-hidden text-start"
           />
         </div>
         <button type="button" className="p-2.5 bg-transparent border border-gray-100 rounded-xl text-[#4A0E0E] shadow-xs active:scale-95">
@@ -133,7 +133,7 @@ const Chat = () => {
           <div
             key={chat.id}
             onClick={() => setActiveChat(chat)}
-            className="bg-transparent border border-gray-50 p-3.5 rounded-2xl shadow-xs flex items-center justify-between cursor-pointer active:scale-99 hover:border-[#D4AF37]/20 transition-all text-right"
+            className="bg-transparent border border-gray-50 p-3.5 rounded-2xl shadow-xs flex items-center justify-between cursor-pointer active:scale-99 hover:border-[#D4AF37]/20 transition-all text-start"
           >
             {/* تصویر اور ٹیکسٹ معلومات */}
             <div className="flex items-center gap-3">

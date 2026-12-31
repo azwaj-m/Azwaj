@@ -51,7 +51,7 @@ const Home = ({ setSelectedProfile, onAction }) => {
   const isRTL = i18n.dir() === 'rtl';
 
   return (
-    <div className="flex flex-col gap-8 pb-4 pt-8 w-full min-h-screen text-right" dir={isRTL ? 'rtl' : 'ltr'}>
+    <div className="flex flex-col gap-8 pb-4 pt-8 w-full min-h-screen text-start" dir={isRTL ? 'rtl' : 'ltr'}>
       
       {/* 🔎 سرچ رزلٹ کے اعداد و شمار */}
       {searchQuery && (

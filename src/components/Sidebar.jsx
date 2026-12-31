@@ -129,12 +129,12 @@ const Sidebar = ({ isOpen, onClose, onAction }) => {
 
         <div className="flex-1 overflow-y-auto px-4 py-4 space-y-1.5 no-scrollbar">
           {menuItems.map((item) => (
-            <button key={item.id} type="button" onClick={() => { item.action(); onClose(); }} className="w-full flex items-center justify-between p-3 rounded-xl hover:bg-[#4A0E0E]/5 group transition-all text-right">
+            <button key={item.id} type="button" onClick={() => { item.action(); onClose(); }} className="w-full flex items-center justify-between p-3 rounded-xl hover:bg-[#4A0E0E]/5 group transition-all text-start">
               <div className={`flex items-center gap-3.5 w-full ${isRTL ? 'flex-row' : 'flex-row-reverse'}`}>
                  <div className="bg-[#F5E6D3]/40 p-2 rounded-xl text-[#4A0E0E] group-hover:bg-[#4A0E0E] group-hover:text-[#D4AF37] transition-all">
                    <item.icon size={16} />
                  </div>
-                 <span className={`text-[#4A0E0E] font-black text-xs flex-1 ${isRTL ? 'text-right' : 'text-left'}`}>
+                 <span className={`text-[#4A0E0E] font-black text-xs flex-1 ${isRTL ? 'text-start' : 'text-start'}`}>
                    {item.label}
                  </span>
               </div>
@@ -146,7 +146,7 @@ const Sidebar = ({ isOpen, onClose, onAction }) => {
               <div className="bg-[#F5E6D3]/60 p-2 rounded-xl text-[#4A0E0E]">
                 <Languages size={16} />
               </div>
-              <span className={`font-black flex-1 text-xs ${isRTL ? 'text-right' : 'text-left'}`}>
+              <span className={`font-black flex-1 text-xs ${isRTL ? 'text-start' : 'text-start'}`}>
                 {t('select_language', 'زبان تبدیل کریں (Language)')}
               </span>
             </div>

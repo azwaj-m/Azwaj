@@ -129,7 +129,7 @@ const EditProfileForm = ({ onSave, onCancel }) => {
   };
 
   return (
-    <div className="h-screen w-full bg-[#2D0A0A] overflow-y-auto overflow-x-hidden flex flex-col" dir="rtl">
+    <div className="h-screen w-full bg-[#2D0A0A] overflow-y-auto overflow-x-hidden flex flex-col">
       <header className="bg-gradient-to-l from-[#4A0E0E] to-[#631212] p-6 rounded-b-[40px] shadow-lg flex items-center justify-between sticky top-0 z-50">
         <button type="button" onClick={onCancel} className="text-white opacity-80 p-2 hover:bg-white/10 rounded-full transition-all">
           <ChevronRight size={24} />
@@ -157,11 +157,11 @@ const EditProfileForm = ({ onSave, onCancel }) => {
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-1">
               <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1 justify-end">نام <User size={12} /></label>
-              <input name="fullName" value={formData.fullName} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" required />
+              <input name="fullName" value={formData.fullName} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" required />
             </div>
             <div className="space-y-1">
               <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1 justify-end">عرفیت <Tag size={12} /></label>
-              <input name="nickName" value={formData.nickName} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input name="nickName" value={formData.nickName} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
           </div>
 
@@ -171,14 +171,14 @@ const EditProfileForm = ({ onSave, onCancel }) => {
                 <PrivacyLock field="dob" />
                 <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1">تاریخ پیدائش <Calendar size={12} /></label>
               </div>
-              <input type="date" name="dob" value={formData.dob} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input type="date" name="dob" value={formData.dob} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
             <div className="space-y-1">
               <div className="flex items-center justify-end gap-2 px-2">
                 <PrivacyLock field="height" />
                 <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1">قد <Ruler size={12} /></label>
               </div>
-              <input name="height" value={formData.height} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input name="height" value={formData.height} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
           </div>
 
@@ -188,14 +188,14 @@ const EditProfileForm = ({ onSave, onCancel }) => {
                 <PrivacyLock field="city" />
                 <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1">شہر <MapPin size={12} /></label>
               </div>
-              <input name="city" value={formData.city} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input name="city" value={formData.city} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
             <div className="space-y-1">
               <div className="flex items-center justify-end gap-2 px-2">
                 <PrivacyLock field="family" />
                 <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1">فیملی <Users size={12} /></label>
               </div>
-              <input name="family" value={formData.family} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input name="family" value={formData.family} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
           </div>
 
@@ -204,33 +204,33 @@ const EditProfileForm = ({ onSave, onCancel }) => {
               <PrivacyLock field="Address" />
               <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1">پتہ <Home size={12} /></label>
             </div>
-            <input name="Address" value={formData.Address} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+            <input name="Address" value={formData.Address} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
           </div>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-1">
               <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1 justify-end">تعلیم <GraduationCap size={12} /></label>
-              <input name="education" value={formData.education} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input name="education" value={formData.education} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
             <div className="space-y-1">
               <div className="flex items-center justify-end gap-2 px-2">
                 <PrivacyLock field="job" />
                 <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1">پیشہ <Briefcase size={12} /></label>
               </div>
-              <input name="job" value={formData.job} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-right" />
+              <input name="job" value={formData.job} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none text-start" />
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-1" onClick={() => setShowReligionModal(true)}>
               <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1 justify-end">مذہب <Moon size={12} /></label>
-              <div className="w-full bg-[#FDF5F5] rounded-2xl p-4 text-xs text-[#4A0E0E] text-right cursor-pointer border border-transparent hover:border-[#D4AF37] transition-all">
+              <div className="w-full bg-[#FDF5F5] rounded-2xl p-4 text-xs text-[#4A0E0E] text-start cursor-pointer border border-transparent hover:border-[#D4AF37] transition-all">
                 {formData.religion}
               </div>
             </div>
             <div className="space-y-1" onClick={() => setShowSectModal(true)}>
               <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1 justify-end">مسلک <Moon size={12} /></label>
-              <div className="w-full bg-[#FDF5F5] rounded-2xl p-4 text-xs text-[#4A0E0E] text-right cursor-pointer border border-transparent hover:border-[#D4AF37] transition-all">
+              <div className="w-full bg-[#FDF5F5] rounded-2xl p-4 text-xs text-[#4A0E0E] text-start cursor-pointer border border-transparent hover:border-[#D4AF37] transition-all">
                 {formData.sect}
               </div>
             </div>
@@ -238,7 +238,7 @@ const EditProfileForm = ({ onSave, onCancel }) => {
 
           <div className="space-y-1">
             <label className="text-[11px] font-bold text-gray-400 flex items-center gap-1 justify-end">تعارف <AlignRight size={12} /></label>
-            <textarea name="intro" rows="3" value={formData.intro} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none resize-none text-right" />
+            <textarea name="intro" rows="3" value={formData.intro} onChange={handleChange} className="w-full bg-[#FDF5F5] border-none rounded-2xl p-4 text-xs text-[#4A0E0E] outline-none resize-none text-start" />
           </div>
         </form>
       </div>

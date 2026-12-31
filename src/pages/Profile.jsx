@@ -19,7 +19,7 @@ const Profile = ({ profile, onBack }) => {
   };
 
   return (
-    <div className="fixed inset-0 bg-[#FDFCFB] z-[100] overflow-y-auto pb-20 animate-in slide-in-from-bottom duration-300 shadow-2xl" dir="rtl">
+    <div className="fixed inset-0 bg-[#FDFCFB] z-[100] overflow-y-auto pb-20 animate-in slide-in-from-bottom duration-300 shadow-2xl">
       {/* ہیڈر امیج اور بیک بٹن */}
       <div className="relative h-[45vh] w-full">
         <img 

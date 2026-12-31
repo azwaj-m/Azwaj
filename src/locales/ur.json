@@ -22,5 +22,17 @@
   "islamabad": "اسلام آباد",
   "engineer": "انجینئر",
   "doctor": "ڈاکٹر",
-  "manager": "مینیجر"
+  "manager": "مینیجر",
+  "marriage": "marriage",
+  "view_profile": "view_profile",
+  "connect": "connect",
+  "top_matches": "top_matches",
+  "explore_all": "explore_all",
+  "age": "age",
+  "prof": "prof",
+  "verified_label": "verified_label",
+  "verified_sub": "verified_sub",
+  "start_chat": "start_chat",
+  "upgrade_msg": "upgrade_msg",
+  "dir": "dir"
 }

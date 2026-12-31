@@ -47,7 +47,7 @@ const ProfileManager = ({ onNavigate, setCurrentView }) => {
 
   // 3️⃣ مین مینیو ویو
   return (
-    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col relative overflow-x-hidden" dir="rtl">
+    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col relative overflow-x-hidden">
       
       {/* پریمیم برانڈ ہیڈر */}
       <header className="bg-gradient-to-r from-[#4A0E0E] to-[#3D0A0A] p-5 rounded-b-[35px] shadow-xl flex items-center justify-between sticky top-0 z-50 border-b border-[#D4AF37]/20">
@@ -88,7 +88,7 @@ const ProfileManager = ({ onNavigate, setCurrentView }) => {
           <button 
             type="button"
             onClick={() => setActiveSubView("edit")}
-            className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between transition-all active:scale-98 hover:border-[#D4AF37]/20 text-right"
+            className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between transition-all active:scale-98 hover:border-[#D4AF37]/20 text-start"
           >
             <div className="flex items-center gap-3.5">
               <div className="p-2.5 bg-[#F5E6D3]/30 rounded-xl text-[#4A0E0E]">
@@ -106,7 +106,7 @@ const ProfileManager = ({ onNavigate, setCurrentView }) => {
           <button 
             type="button"
             onClick={() => setActiveSubView("blocked")}
-            className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between transition-all active:scale-98 hover:border-[#D4AF37]/20 text-right"
+            className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between transition-all active:scale-98 hover:border-[#D4AF37]/20 text-start"
           >
             <div className="flex items-center gap-3.5">
               <div className="p-2.5 bg-red-50 rounded-xl text-red-600">
@@ -121,7 +121,7 @@ const ProfileManager = ({ onNavigate, setCurrentView }) => {
           </button>
 
           {/* شناختی تصدیق */}
-          <div className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between text-right">
+          <div className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between text-start">
             <div className="flex items-center gap-3.5">
               <div className="p-2.5 bg-green-50 rounded-xl text-green-600">
                 <Shield size={18} />
@@ -134,7 +134,7 @@ const ProfileManager = ({ onNavigate, setCurrentView }) => {
           </div>
 
           {/* ممبرشپ کارڈ */}
-          <div className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between text-right">
+          <div className="w-full bg-transparent border border-gray-100 p-4 rounded-2xl shadow-md flex items-center justify-between text-start">
             <div className="flex items-center gap-3.5">
               <div className="p-2.5 bg-amber-50 rounded-xl text-amber-600">
                 <CreditCard size={18} />

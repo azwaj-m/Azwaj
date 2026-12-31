@@ -86,7 +86,7 @@ function Login({ onLoginSuccess }) {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col justify-center items-center px-5 relative overflow-x-hidden" dir="rtl">
+    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col justify-center items-center px-5 relative overflow-x-hidden">
       
       {/* پریمیم بیک گراؤنڈ آرٹ شیڈز */}
       <div className="absolute top-[-20%] left-[-20%] w-[80vw] h-[80vw] rounded-full bg-[#F5E6D3]/40 blur-[120px] pointer-events-none" />
@@ -158,7 +158,7 @@ function Login({ onLoginSuccess }) {
                 placeholder="+923001234567"
                 value={phoneNumber}
                 onChange={(value) => setPhoneNumber("+" + value)}
-                className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-left"
+                className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-start"
                 required
               />
             </div>
@@ -169,7 +169,7 @@ function Login({ onLoginSuccess }) {
                 placeholder="اپنا پاس ورڈ لکھیں"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-right"
+                className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-start"
                 required
               />
             </div>
@@ -192,7 +192,7 @@ function Login({ onLoginSuccess }) {
                   placeholder="+923001234567"
                   value={phoneNumber}
                   onChange={(value) => setPhoneNumber("+" + value)}
-                  className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-left"
+                  className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-start"
                   required
                 />
               </div>
@@ -205,7 +205,7 @@ function Login({ onLoginSuccess }) {
                       placeholder="اپنا نام لکھیں"
                       value={displayName}
                       onChange={(e) => setDisplayName(e.target.value)}
-                      className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-right"
+                      className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-start"
                       required
                     />
                   </div>
@@ -216,7 +216,7 @@ function Login({ onLoginSuccess }) {
                       placeholder="مضبوط پاس ورڈ بنائیں"
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
-                      className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-right"
+                      className="w-full bg-[#F5E6D3]/20 border border-[#D4AF37]/10 focus:border-[#D4AF37] text-[#4A0E0E] text-xs font-bold rounded-xl px-4 py-3.5 focus:outline-none transition-all text-start"
                       required
                     />
                   </div>

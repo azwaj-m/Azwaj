@@ -21,7 +21,7 @@ const About = ({ onBack }) => {
   ];
 
   return (
-    <div className="animate-in fade-in slide-in-from-right duration-500 bg-[#FDF5F5] min-h-screen pb-20 text-right" dir="rtl">
+    <div className="animate-in fade-in slide-in-from-right duration-500 bg-[#FDF5F5] min-h-screen pb-20 text-start">
       {/* ہیڈر سیکشن */}
       <div className="bg-[#4A0E0E] p-8 rounded-b-[50px] shadow-2xl relative overflow-hidden">
         <div className="absolute top-[-20px] left-[-20px] w-40 h-40 bg-white/5 rounded-full blur-3xl"></div>

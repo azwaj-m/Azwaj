@@ -62,7 +62,7 @@ export default function Subscription({ onBack, setPage }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#1a0007] text-white pb-32 font-sans selection:bg-[#D4AF37]" dir="rtl">
+    <div className="min-h-screen bg-[#1a0007] text-white pb-32 font-sans selection:bg-[#D4AF37]">
       {/* LUXURY BACKGROUND OVERLAY */}
       <div className="fixed inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-[#4a0018] via-[#1a0007] to-black pointer-events-none"></div>
 
@@ -147,7 +147,7 @@ export default function Subscription({ onBack, setPage }) {
                       <p className="text-xs text-[#D4AF37] font-bold">{plan.duration}</p>
                     </div>
                   </div>
-                  <div className="text-right">
+                  <div className="text-start">
                     <div className="text-2xl font-black">Rs {plan.pkr}</div>
                     <div className="text-[8px] opacity-50 font-bold uppercase">Manual Payment</div>
                   </div>
@@ -209,7 +209,7 @@ export default function Subscription({ onBack, setPage }) {
           {faqs.map((faq, i) => (
             <div key={i} className="bg-white/5 backdrop-blur-sm border border-white/5 rounded-2xl overflow-hidden">
               <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full px-5 py-4 flex justify-between items-center active:bg-white/5 transition-all">
-                <span className="text-[10px] font-black text-right">{faq.q}</span>
+                <span className="text-[10px] font-black text-start">{faq.q}</span>
                 <ChevronDown size={14} className={`text-[#D4AF37] transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
               </button>
               {openFaq === i && <div className="px-5 pb-4 text-[9px] font-medium text-white/60 leading-relaxed border-t border-white/5 pt-3 animate-in fade-in duration-300">{faq.a}</div>}

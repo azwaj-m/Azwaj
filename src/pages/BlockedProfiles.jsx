@@ -14,7 +14,7 @@ const BlockedProfiles = ({ onBack }) => {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col relative" dir="rtl">
+    <div className="w-full min-h-screen bg-[#FFFDF9] text-[#4A0E0E] flex flex-col relative">
       
       {/* 👑 پریمیم ہیڈر */}
       <header className="bg-gradient-to-r from-[#4A0E0E] to-[#3D0A0A] p-5 rounded-b-[35px] shadow-xl flex items-center gap-4 sticky top-0 z-50 border-b border-[#D4AF37]/20">
