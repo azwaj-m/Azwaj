@@ -11,6 +11,16 @@ import {
 } from "firebase/auth";
 import { doc, getDoc, setDoc, collection, query, where, getDocs, serverTimestamp } from "firebase/firestore";
 
+function normalizePhoneNumber(phoneNumber) {
+  let raw = String(phoneNumber || "").trim().replace(/[\s\-()]/g, "");
+  if (!raw) return "";
+  if (raw.startsWith("+")) return raw;
+  if (raw.startsWith("00")) return "+" + raw.slice(2);
+  if (raw.startsWith("03") && raw.length === 11) return "+92" + raw.slice(1);
+  if (raw.startsWith("92") && raw.length >= 11) return "+" + raw;
+  return "+" + raw;
+}
+
 function phoneToInternalAuthEmail(phoneNumber) {
   const digits = String(phoneNumber || "").replace(/\D/g, "");
   return `p_${digits}@azwaj-auth.local`;
@@ -46,7 +56,7 @@ export const AuthService = {
 
   checkIfPhoneExists: async (phoneNumber) => {
     try {
-      const normalized = String(phoneNumber || "").trim();
+      const normalized = normalizePhoneNumber(phoneNumber);
       if (!normalized || !db) return false;
       const q = query(collection(db, "users"), where("phoneNumber", "==", normalized));
       const snap = await getDocs(q);
@@ -59,7 +69,9 @@ export const AuthService = {
   sendOTP: async (phoneNumber) => {
     if (!auth) throw new Error("Firebase Auth not ready");
     const verifier = AuthService.setupRecaptcha("recaptcha-container");
-    const confirmation = await signInWithPhoneNumber(auth, phoneNumber, verifier);
+    const normalized = normalizePhoneNumber(phoneNumber);
+      if (!normalized) throw new Error("درست موبائل نمبر درج کریں۔");
+      const confirmation = await signInWithPhoneNumber(auth, normalized, verifier);
     window.__azwajOtpConfirmation = confirmation;
     return confirmation;
   },
@@ -90,22 +102,19 @@ export const AuthService = {
     if (!user?.uid || !db) return null;
     const payload = {
       uid: user.uid,
-      phoneNumber: extraData.phoneNumber || user.phoneNumber || "",
+      phoneNumber: normalizePhoneNumber(extraData.phoneNumber || user.phoneNumber || ""),
       updatedAt: serverTimestamp(),
-      ...extraData,
+      ...(() => { const { customPassword, password, ...safe } = extraData || {}; return safe; })(),
     };
     await setDoc(doc(db, "users", user.uid), payload, { merge: true });
     return { id: user.uid, ...payload };
   },
 
   loginWithGoogle: async () => {
-    try {
       if (!googleProvider || !auth) throw new Error("Google Provider not initialized");
-      return await signInWithPopup(auth, googleProvider);
-    } catch {
-      return null;
-    }
-  },
+      const cred = await signInWithPopup(auth, googleProvider);
+      return cred?.user ? { id: cred.user.uid, uid: cred.user.uid, displayName: cred.user.displayName, email: cred.user.email, photoURL: cred.user.photoURL } : null;
+    },
 
   logout: () => (auth ? signOut(auth) : Promise.resolve()),
 };

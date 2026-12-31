@@ -14,7 +14,7 @@ const FALLBACK_USER = {
   age: 26,
   jobKey: "developer",
   cityKey: "lahore",
-  premiumStatus: true,
+  premiumStatus: false,
   _isLive: false,
 };
 
@@ -29,7 +29,7 @@ export const UserProvider = ({ children }) => {
       unsubDoc();
 
       if (!authUser || !authUser.uid) {
-        setUserData((prev) => ({ ...FALLBACK_USER, ...prev, _isLive: false }));
+        setUserData({ ...FALLBACK_USER, _isLive: false });
         setLoading(false);
         return;
       }
