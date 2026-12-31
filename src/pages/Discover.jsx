@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSearchTranslator } from '../hooks/useSearchTranslator';
+import { useLiveProfiles } from '../hooks/useLiveProfiles';
 import { Search } from 'lucide-react';
 
 const Discover = () => {
@@ -10,7 +11,7 @@ const Discover = () => {
 
   // ڈیمو یا ڈیٹا بیس سے آنے والے پروفائلز کا ڈیٹا
   // (یقینی بنائیں کہ ان میں cityKey, countryKey اور jobKey موجود ہوں)
-  const [profiles, setProfiles] = useState([
+  const seedProfiles = [
     {
       id: 1,
       name: "Sana Ali",
@@ -56,7 +57,15 @@ const Discover = () => {
       jobKey: "doctor",
       photoURL: "https://share.google/Iz3ok4UpLkcohAIXN"
     }
-  ]);
+  ];
+  const mergedProfiles = useLiveProfiles(seedProfiles);
+  const [profiles, setProfiles] = useState(seedProfiles);
+
+  useEffect(() => {
+    if (Array.isArray(mergedProfiles) && mergedProfiles.length > 0) {
+      setProfiles(mergedProfiles);
+    }
+  }, [mergedProfiles]);
 
   // ہر لفظ اور ہر زبان کے حساب سے فلٹر کرنا
   const filteredProfiles = profiles.filter((profile) =>
